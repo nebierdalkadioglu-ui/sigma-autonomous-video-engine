@@ -1,0 +1,30 @@
+# Kisisel sifreler ve anahtarlar - ASLA GitHub'a yuklenmesin
+*.json
+!*.json.example
+
+# Sistem oturum dosyasi
+token.json
+
+# Uretilen video/ses/resim arsivi
+sigma_arsiv/
+dowland/
+
+# Gecici video dosyalari
+*TEMP_MPY*
+*.mp4
+*.mp3
+*.png
+temp_scene.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit cache
+.streamlit/
+
+# Sanal ortam
+venv/
+.venv/
+env/
